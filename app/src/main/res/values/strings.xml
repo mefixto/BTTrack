@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BTTrack</string>
+    <string name="no_monitoring">Sin monitoreo activo</string>
+    <string name="stop_monitoring">Detener</string>
+    <string name="view_map">Ver mapa</string>
+    <string name="paired_devices">Dispositivos emparejados</string>
+</resources>
